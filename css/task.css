@@ -1,0 +1,32 @@
+.test-text {
+    padding: 15px;
+}
+
+.site-link {
+    color: blue;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.site-link:hover {
+    color: red;
+    letter-spacing: 5px;
+}
+
+.svg-box {
+    width: 500px;
+    margin-top: 30px;
+}
+
+svg {
+    width: 100%;
+    height: auto;
+}
+
+#ball {
+    transition: 3s;
+}
+
+.move-ball {
+    transform: translateY(-1300px);
+}
